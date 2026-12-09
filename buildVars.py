@@ -17,7 +17,7 @@ addon_info = AddonInfo(
 		"and VHF propagation via a virtual keyboard interface designed for screen readers. "
 		"No visual elements. Data from hamqsl.com."
 	),
-	addon_version="26.12.09",
+	addon_version="2026.12.09",
 	# Translators: what's new content for the add-on version to be shown in the add-on store
 	addon_changelog=_(
 		"Исправлены мелкие ошибки в коде и документации. Обновлена версия."
