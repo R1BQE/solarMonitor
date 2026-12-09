@@ -17,7 +17,7 @@ addon_info = AddonInfo(
 		"and VHF propagation via a virtual keyboard interface designed for screen readers. "
 		"No visual elements. Data from hamqsl.com."
 	),
-	addon_version="2025.7.15",
+	addon_version="26.12.09",
 	# Translators: what's new content for the add-on version to be shown in the add-on store
 	addon_changelog=_(
 		"Исправлены мелкие ошибки в коде и документации. Обновлена версия."
@@ -27,7 +27,7 @@ addon_info = AddonInfo(
 	addon_sourceURL="https://github.com/R1BQE/solarMonitor",
 	addon_docFileName="readme.html",
 	addon_minimumNVDAVersion="2025.1",
-	addon_lastTestedNVDAVersion="2026.1.1",
+	addon_lastTestedNVDAVersion="2026.3",
 	addon_updateChannel="stable",
 	addon_license="GPL v2",
 	addon_licenseURL="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
